@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infra-shift"
+version = "0.1.0"
+description = "Audit, translate, and verify migrations from commercially restricted software (Docker, Terraform, Redis) to open-source alternatives (Podman, OpenTofu, Valkey)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "Amit Kumar Gupta", email = "32707843+yoursamitgupta@users.noreply.github.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+infra-shift = "infrashift.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
