@@ -11,4 +11,4 @@
 | :--- | :--- |
 | `0.1.x` | Yes |
 
-Report security issues privately to **amitgupta.tci@gmail.com** (48-hour acknowledgment SLA).
+Report security issues privately to **32707843+yoursamitgupta@users.noreply.github.com** (48-hour acknowledgment SLA).
